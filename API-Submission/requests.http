@@ -1,0 +1,9 @@
+POST http://localhost:5049/users
+Content-Type: application/json
+
+{
+  "name": "Charlie",
+  "email": "charlie@example.com"
+}
+
+Get http://localhost:5049/user/3
